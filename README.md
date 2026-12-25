@@ -8,6 +8,8 @@ When a flood hits a district in Malaysia, how many people are exposed, and does 
 
 Risk indices usually count exposed people. The number that decides outcomes is whether care is still standing when people need it. If facilities and people fail together, the same exposure means something far worse; if facilities are protected, it means something milder.
 
+![Flood exposure and weak capacity across the 144 districts of Malaysia](figures/fig8_map.png)
+
 ## Data
 
 HeiGIT "Malaysia - Risk Assessment Indicators" (HDX), admin level 2: demographics, vulnerability, rural population, facilities, access, rural accessibility index, evacuability, flood exposure at four return periods, cyclone exposure, and recorded IDMC and GLIDE events. 144 districts, one row each, joined on `ADM2_PCODE` with no missing keys.
@@ -48,16 +50,65 @@ Administrative boundaries: HDX COD-AB Malaysia, simplified for mapping.
 
 ## Figures
 
-- `fig1_gap_curve.png` people, hospitals and primary care across four return periods
-- `fig2_exposure_capacity.png` exposure against weak capacity, sized by population
-- `fig3_sunburst.png` exposed people by state and district
-- `fig4_lorenz.png` concentration of exposure
-- `fig5_correlation.png` correlation between the four indices
-- `fig6_network.png` district network, node size is betweenness
-- `fig7_priority.png` the 20 districts to protect first
-- `fig8_map.png` flood exposure and weak capacity by district
-- `fig9_cascade.png` hospital overload after patients move
-- `fig10_threshold.png` districts over capacity by return period
+**People and care do not flood together**
+
+Share of people, hospitals and primary care exposed at 30 cm, across the four return periods.
+
+![People and care do not flood together](figures/fig1_gap_curve.png)
+
+**Exposure against weak capacity**
+
+Each bubble is a district, sized by population. The two axes are close to independent.
+
+![Exposure against weak capacity](figures/fig2_exposure_capacity.png)
+
+**Exposed people by state and district**
+
+Where the exposed population sits, coloured by weak capacity.
+
+![Exposed people by state and district](figures/fig3_sunburst.png)
+
+**Concentration of exposure**
+
+Districts ranked by exposure. Half of all exposure sits in 29 of 144 districts.
+
+![Concentration of exposure](figures/fig4_lorenz.png)
+
+**The four indices**
+
+Spearman correlation. Access and evacuation are one dimension, not two.
+
+![The four indices](figures/fig5_correlation.png)
+
+**The district network**
+
+Districts linked to their nearest neighbours. Node size is betweenness, colour is flood exposure.
+
+![The district network](figures/fig6_network.png)
+
+**The 20 districts to protect first**
+
+Ranked by exposure times weak capacity. The ranking depends on those weights.
+
+![The 20 districts to protect first](figures/fig7_priority.png)
+
+**Exposure and capacity, side by side**
+
+Flood exposure at RP100 on the left, weak capacity on the right.
+
+![Exposure and capacity, side by side](figures/fig8_map.png)
+
+**Overload after patients move**
+
+Districts above their surviving capacity once patients move to the nearest standing facilities.
+
+![Overload after patients move](figures/fig9_cascade.png)
+
+**The threshold**
+
+Districts pushed beyond hospital capacity as the return period rises, then saturation.
+
+![The threshold](figures/fig10_threshold.png)
 
 ## Limits
 
